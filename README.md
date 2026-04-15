@@ -159,7 +159,7 @@ Welcome Screen
 
 ```bash
 # 1. Clone and install
-git clone [https://github.com/your-org/hakku.git](https://github.com/yantongggg/HakKu) && cd hakku
+git clone https://github.com/yantongggg/HakKu && cd hakku
 npm install
 
 # 2. Add your Gemini API key
@@ -216,6 +216,12 @@ hakku/
 # 🎥 Demo
 
 [Watch the Demo Video](https://drive.google.com/file/d/1uo1dbaDWmi28-qSwRvH4JtfDcJp1P7rc/view?usp=sharing)
+
+---
+
+# Architecture
+
+https://hakku-security-architecture.tiiny.site/
 
 ---
 
