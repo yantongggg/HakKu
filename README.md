@@ -30,6 +30,40 @@ It consolidates verified eligibility attributes — **B40**, **student**, **seni
 
 ---
 
+# 🌍 SDG Alignment
+
+HakKu is built under **Track 2: Citizens First (GovTech & Digital Services)** and aligns most strongly with:
+
+## 🟣 SDG 16: Peace, Justice & Strong Institutions
+
+HakKu strengthens digital governance by making public service delivery **transparent, secure, and citizen-centric**.
+
+### 🔐 Transparent & Trustworthy Systems
+HakKu implements a **zero-trust architecture** with privacy-preserving verification (MyDigital ID + steganographic QR), ensuring:
+- No exposure of personal data  
+- Tamper-proof eligibility validation  
+
+### 🛡️ Fraud & Leakage Prevention
+By leveraging **Soulbound Eligibility Tokens (SETs)**:
+- Eligibility cannot be transferred or forged  
+- Only verified citizens can access benefits  
+- Reduces scams, fake claims, and middlemen abuse  
+
+### ⚖️ Equal Access to Government Services
+HakKu removes traditional barriers such as:
+- Complex application processes  
+- Fragmented systems across agencies  
+
+Instead, it provides:
+- Automatic eligibility matching  
+- Instant verification with no forms required  
+
+### 🏛️ Strengthening GovTech Infrastructure
+HakKu acts as a **unified eligibility layer**:
+- Enables interoperability across ministries  
+- Supports real-time verification  
+- Scales as national digital infrastructure  
+
 # 🤖 AI Features — Powered by Google Gemini
 
 All 10 AI features are **verified working** and call real AI endpoints. Only anonymized Soulbound Eligibility Tokens (SETs) are sent to the AI — **no IC numbers, names, or addresses are ever exposed.**
@@ -215,7 +249,7 @@ hakku/
 
 # 🎥 Demo
 
-[Watch the Demo Video](https://drive.google.com/file/d/1uo1dbaDWmi28-qSwRvH4JtfDcJp1P7rc/view?usp=sharing)
+[Watch the Demo Video](https://youtu.be/mvm-39UX7D8)
 
 ---
 
