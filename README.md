@@ -29,6 +29,28 @@ It consolidates verified eligibility attributes — **B40**, **student**, **seni
 **No applications. No repeated uploads. No fraud. HakKu makes benefits find the people.**
 
 ---
+## 🧩 Problem Statement
+
+In Malaysia, a critical gap exists in the subsidy and public service ecosystem:  
+**eligibility does not equal access.**
+
+Millions of citizens—especially **B40 communities, students, and senior citizens**—qualify for government assistance (e.g., STR, PTPTN, JKM support), yet many never receive it due to:
+
+- 🧾 **Complex application processes** requiring repeated form submissions  
+- 🏢 **Fragmented systems** across multiple government agencies  
+- 📉 **Low awareness** of available benefits and eligibility status  
+- ⚠️ **Rising scams and fraud** targeting vulnerable populations  
+
+As a result:
+- Government subsidies are **underutilized or misallocated**  
+- Eligible citizens are **excluded from essential support**  
+- Trust in digital public services is **weakened**  
+
+### 🎯 Core Problem
+
+> **Malaysia does not lack subsidies—it lacks a secure, unified, and proactive way to deliver them to the right people.**
+
+HakKu addresses this by transforming **passive eligibility into proactive access**, ensuring that benefits reach the citizens who are entitled to them—securely, instantly, and without friction.
 
 # 🌍 SDG Alignment
 
